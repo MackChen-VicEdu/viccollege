@@ -1,6 +1,7 @@
 const translations = {
   en: {
     // Top Bar
+    wip_notice_banner: "<strong>Notice:</strong> This website is a work in progress and is <strong>not</strong> the official website of Victoria International College. To avoid any misunderstanding, please visit the official website at <a href=\"https://www.viccollege.com\" target=\"_blank\" rel=\"noopener noreferrer\">www.viccollege.com</a>.",
     topbar_call: "Call Us: 416-665-6668",
     topbar_email: "info@viccollege.com",
     topbar_address: "7050 Woodbine Ave., Unit 300, Markham, ON L3R 4G8",
@@ -900,6 +901,7 @@ const translations = {
 
   zh: {
     // Top Bar
+    wip_notice_banner: "<strong>温馨提示：</strong> 本网站目前为<strong>开发测试中的预览页面（Work in Progress）</strong>，<strong>并非维多利亚国际学院官方网站</strong>。为避免误导，请访问官方网站：<a href=\"https://www.viccollege.com\" target=\"_blank\" rel=\"noopener noreferrer\">www.viccollege.com</a>。",
     topbar_call: "咨询热线: 416-665-6668",
     topbar_email: "info@viccollege.com",
     topbar_address: "7050 Woodbine Ave., Unit 300, Markham, ON L3R 4G8",
